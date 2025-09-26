@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Builder</title>
+     <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+<div class="container">
+  <!-- Left Form -->
+  <div class="form-section">
+    <h2>Personal Info</h2>
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="email" id="email" placeholder="Email">
+    <input type="text" id="phone" placeholder="Phone">
+    <input type="text" id="address" placeholder="Address">
+    <input type="file" id="photo" accept="image/*">
+
+    <h2>Objective</h2>
+    <textarea id="objective" placeholder="Your career objective"></textarea>
+
+    <h2>Education</h2>
+    <div id="educationSection">
+      <div class="section-entry">
+        <input type="text" placeholder="Qualification">
+        <input type="text" placeholder="Institute">
+        <input type="text" placeholder="Year">
+        <input type="text" placeholder="Percentage/CGPA">
+      </div>
+    </div>
+    <button type="button" onclick="addEducation()">+ Add Education</button>
+
+    <h2>Experience</h2>
+    <div id="experienceSection">
+      <div class="section-entry">
+        <input type="text" placeholder="Role">
+        <input type="text" placeholder="Company">
+        <input type="text" placeholder="Duration">
+      </div>
+    </div>
+    <button type="button" onclick="addExperience()">+ Add Experience</button>
+
+    <h2>Skills</h2>
+    <div id="skillsSection">
+      <input type="text" placeholder="Skill">
+    </div>
+    <button type="button" onclick="addSkill()">+ Add Skill</button>
+
+    <h2>Languages</h2>
+    <div id="languagesSection">
+      <input type="text" placeholder="Language">
+    </div>
+    <button type="button" onclick="addLanguage()">+ Add Language</button>
+
+    <h2>Projects</h2>
+    <div id="projectsSection">
+      <div class="section-entry">
+        <input type="text" placeholder="Project Title">
+        <textarea placeholder="Project Description"></textarea>
+      </div>
+    </div>
+    <button type="button" onclick="addProject()">+ Add Project</button>
+
+    <h2>Custom Section</h2>
+    <div id="customSection">
+      <div class="section-entry">
+        <input type="text" placeholder="Section Title">
+        <textarea placeholder="Content"></textarea>
+      </div>
+    </div>
+    <button type="button" onclick="addCustom()">+ Add Section</button>
+
+    <h2>Template</h2>
+    <select id="template">
+     
+      <option value="template3">Template 1 (Right Sidebar Red)</option>
+      <option value="template4">Template 2 (Left Sidebar Blue)</option>
+    </select>
+
+    <button type="button" onclick="generateResume()">Generate Resume</button>
+    <button type="button" onclick="downloadPDF()">Download PDF</button>
+  </div>
+  <div class="preview-section">
+    <h2>Resume Preview</h2>
+    <div id="resumePreview" style="background:#ffffff; padding:20px; min-height:500px; border:1px solid #ddd;"></div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script src="javascript/script.js"></script>
+
+</body>
+</html>
